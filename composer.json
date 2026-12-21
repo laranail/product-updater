@@ -36,7 +36,7 @@
         "illuminate/filesystem": "^13.0",
         "laravel/framework": "^13.46",
         "laranail/package-tools": "^0.1.10",
-        "laranail/license-verifier": "^0.1",
+        "laranail/license-verifier": "^0.2",
         "laranail/console": "^0.1"
     },
     "require-dev": {
